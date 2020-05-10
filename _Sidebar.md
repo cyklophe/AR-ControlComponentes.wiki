@@ -4,3 +4,4 @@
 * [Control de diodo led](https://github.com/cyklophe/AR-ControlComponentes/wiki/AR00003)
 * [Control de servo](https://github.com/cyklophe/AR-ControlComponentes/wiki/AR00004)
 * [Control de mando infrarrojo](https://github.com/cyklophe/AR-ControlComponentes/wiki/AR00005)
+* [Control de buzzer]()
