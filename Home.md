@@ -5,4 +5,3 @@
 5. Control de mando infrarrojo [>>](https://github.com/cyklophe/AR-ControlComponentes/wiki/AR00005)
 6. Control de buzzer [>>](https://github.com/cyklophe/AR-ControlComponentes/wiki/AR00006)
 
-[AR00001](AR00001)
