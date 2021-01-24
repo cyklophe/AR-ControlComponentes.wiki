@@ -5,3 +5,4 @@
 * [Control de servo](https://github.com/cyklophe/AR-ControlComponentes/wiki/AR00004)
 * [Control de mando infrarrojo](https://github.com/cyklophe/AR-ControlComponentes/wiki/AR00005)
 * [Control de buzzer](https://github.com/cyklophe/AR-ControlComponentes/wiki/AR00006)
+* [Enfriador de liquidos](https://github.com/cyklophe/AR-ControlComponentes/wiki/AR00007)
